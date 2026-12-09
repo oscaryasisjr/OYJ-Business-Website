@@ -1,3 +1,4 @@
+
 /* =========================================
    OYJ BUSINESS - GLOBAL STYLES
 ========================================= */
@@ -58,7 +59,6 @@ img {
 }
 
 
-
 /* =========================================
    HERO SECTION
 ========================================= */
@@ -76,7 +76,7 @@ img {
 
     background-image: url("../images/oyj-business-hero.png");
     background-size: cover;
-    background-position: center;
+    background-position: 65% center;
     background-repeat: no-repeat;
 
     background-color: var(--gray);
@@ -838,6 +838,7 @@ img {
     margin-top: 15px;
 }
 
+
 /* =========================================
    RESPONSIVE - TABLET
 ========================================= */
@@ -863,6 +864,21 @@ img {
     .contact-grid {
         gap: 45px;
     }
+
+    /* HERO BACKGROUND */
+    .hero {
+        background-position: 72% center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(245,243,239,0.97) 0%,
+            rgba(245,243,239,0.91) 40%,
+            rgba(245,243,239,0.65) 70%,
+            rgba(245,243,239,0.20) 100%
+        );
+    }
 }
 
 
@@ -881,15 +897,18 @@ img {
         height: 100svh;
         max-height: 900px;
 
-        background-position: 63% center;
+        /* Keep the person toward the visible right side */
+        background-position: 78% center;
+        background-size: cover;
     }
 
     .hero-overlay {
         background: linear-gradient(
             90deg,
             rgba(245,243,239,0.97) 0%,
-            rgba(245,243,239,0.92) 55%,
-            rgba(245,243,239,0.65) 100%
+            rgba(245,243,239,0.92) 48%,
+            rgba(245,243,239,0.72) 75%,
+            rgba(245,243,239,0.35) 100%
         );
     }
 
@@ -934,7 +953,6 @@ img {
     .contact-form-wrapper {
         padding: 25px;
     }
-
 }
 
 
@@ -950,12 +968,28 @@ img {
 
     .hero {
         min-height: 720px;
-        background-position: 62% center;
+
+        /*
+        Keep the image height proportional.
+        Align the right side of the image so
+        the person remains more visible.
+        */
+        background-position: 85% center;
+        background-size: auto 100%;
     }
 
     .hero-container {
         width: calc(100% - 40px);
         padding-top: 70px;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(245,243,239,0.97) 0%,
+            rgba(245,243,239,0.93) 48%,
+            rgba(245,243,239,0.78) 100%
+        );
     }
 
     .hero-label {
@@ -1022,8 +1056,8 @@ img {
     .scroll-indicator {
         display: none;
     }
-
 }
+
 
 /* =========================================
    EXTRA SMALL SCREEN FIX - 300px
@@ -1043,6 +1077,15 @@ img {
     .hero-container {
         width: calc(100% - 24px);
         max-width: 100%;
+    }
+
+    .hero {
+        /*
+        Keep the background image's original
+        proportions on very small screens.
+        */
+        background-size: auto 100%;
+        background-position: 88% center;
     }
 
     .hero-content h1 {
@@ -1081,6 +1124,17 @@ img {
 
     .logo-text {
         font-size: 12px;
+    }
+}
+
+/* =========================================
+   EXTRA SMALL SCREEN - 240px
+========================================= */
+
+@media (max-width: 240px) {
+
+    .hero {
+        background-position: 75% center;
     }
 
 }
