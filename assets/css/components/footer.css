@@ -1,0 +1,136 @@
+
+.footer {
+    padding: 75px 0 25px;
+    background: #111F2A;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 50px;
+
+    padding-bottom: 55px;
+}
+
+.footer-logo .logo-text {
+    color: var(--white);
+}
+
+.footer-brand > p {
+    max-width: 270px;
+    color: #AAB8C0;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-top: 20px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.footer-column h3 {
+    color: var(--white);
+    font-family: var(--heading-font);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-column a {
+    color: #AAB8C0;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: var(--gold);
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: #AAB8C0;
+    font-size: 11px;
+}
+
+.back-top {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.back-top:hover {
+    color: var(--white);
+}
+
+/* =========================================
+   FOOTER RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .footer-top {
+        gap: 30px;
+    }
+
+}
+
+
+/* =========================================
+   FOOTER RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 25px;
+    }
+
+}
+
+
+/* =========================================
+   FOOTER RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}
+
+
+/* =========================================
+   FOOTER RESPONSIVE - EXTRA SMALL
+========================================= */
+
+@media (max-width: 300px) {
+
+    .footer-top {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}

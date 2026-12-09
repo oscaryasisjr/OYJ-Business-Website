@@ -1,0 +1,18 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #172B3A;
+    --gold: #D99A32;
+    --charcoal: #25272B;
+    --gray: #E5E4E2;
+    --white: #FFFFFF;
+    --warm-white: #F5F3EF;
+    --text: #5B6268;
+    --border: #E4E1DB;
+
+    --heading-font: 'Poppins', sans-serif;
+    --body-font: 'Inter', sans-serif;
+
+    --container: 1200px;
+}
