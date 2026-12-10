@@ -550,7 +550,11 @@
 
                     <div class="contact-form-wrapper reveal">
 
-                        <form id="contact-form">
+                        <form id="contact-form"
+      action="https://formspree.io/f/xbgylrdy"
+      method="POST">
+
+    <input type="hidden" name="website" value="OYJ Business">
 
                             <div class="form-row">
 
@@ -626,6 +630,32 @@
 
     </main>
 
+    <!-- ================= SUCCESS MODAL ================= -->
+
+<div class="success-modal" id="successModal" role="dialog"
+     aria-modal="true" aria-labelledby="modal-title">
+
+    <div class="success-modal-content">
+
+        <div class="success-icon">
+            <ion-icon name="checkmark-circle"></ion-icon>
+        </div>
+
+        <h2 id="modal-title">Message Sent!</h2>
+
+        <p>
+            Thank you for contacting OYJ Business.
+            Your inquiry has been successfully sent.
+            We'll get back to you as soon as possible.
+        </p>
+
+        <button type="button" id="closeSuccessModal">
+            Okay, Got It
+        </button>
+
+    </div>
+
+</div>
 
     <!-- ================= FOOTER ================= -->
 
@@ -704,8 +734,15 @@
 
     </footer>
 
-
     <script src="assets/js/script.js"></script>
+<script src="assets/js/contact.js"></script>
+
+<!-- IONICONS -->
+<script type="module"
+src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+<script nomodule
+src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
 </body>
 </html>
